@@ -1,0 +1,39 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 class="heading" id="head">Hello</h1>
+    <h2 class="heading">Hello 2</h2>
+    <h3 class="heading">Hello 3</h3>
+    <h4 class="heading">Hello 4</h4>
+    <h2 class="heading">Hello 5</h2>
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi sint
+      veniam natus odit architecto dicta magnam voluptatum libero ratione
+      voluptatem quidem, dolores aspernatur at? Nisi neque quidem suscipit
+      eligendi aspernatur.
+    </p>
+  </body>
+  <script>
+  let a = document.getElementsByTagName("h1")
+  // console.log(a);
+  // a.style.color = "red"
+
+//  let b = document.getElementById("head")
+
+//  b.style.color = "red"
+
+let c = document.getElementsByClassName("heading")
+// console.log(c[1]);
+// c[4].style.color = "red"
+
+for(let a=0;a<c.length;a++){
+  c[a].style.color = "red"
+}
+
+  
+  </script>
+</html>

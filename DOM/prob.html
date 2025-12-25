@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="name" type="text" placeholder="Enter your name">
+    <br><br>
+    <input id="number" type="number" placeholder="Enter your Number">
+    <br><br>
+
+    <select id="gender">
+        <option value="">select</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select>
+<br><br>
+  <button onclick="btn()">Click me</button>
+    <br><br>
+    <hr>
+    <h1 id="get1"></h1>
+    <h1 id="get2"></h1>
+    <h1 id="get3"></h1>
+
+</body>
+<script>
+    let a = document.getElementById("name")
+    let b = document.getElementById("number")
+    let c = document.getElementById("gender")
+    let x = document.getElementById("get1")
+    let y = document.getElementById("get2")
+    let z = document.getElementById("get3")
+
+       function btn(){
+        x.innerText = a.value
+        y.innerText = b.value
+        z.innerText = c.value
+       }
+</script>
+</html>
